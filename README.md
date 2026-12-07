@@ -8,7 +8,9 @@ I’m interested in how data is turned into reliable predictions and useful soft
 
 ## Featured project
 
-**Family Compass** is a consent-based family planning prototype built with Flutter. [Start with the walkthrough](projects/family-compass.md), then explore the [released source](https://github.com/AbdullahSHamadeh/SMAC2026). The example scenarios are simulated.
+**Family Compass** is a consent-based family planning prototype built with Flutter. [Try the browser demo](https://abdullahshamadeh.github.io/SMAC2026/) · [Read the walkthrough and see both screenshots](projects/family-compass.md) · [Released source](https://github.com/AbdullahSHamadeh/SMAC2026). The example scenarios are simulated.
+
+[Open the portfolio website](https://abdullahshamadeh.github.io/ai-engineering-portfolio/) for a quick overview.
 
 ## Start here
 

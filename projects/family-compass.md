@@ -4,6 +4,13 @@
 
 Family Compass is a Flutter prototype for planning family gatherings without treating sharing as automatic. The prototype emphasizes a simple planning flow and ways to participate without exposing more than people intend to share.
 
+[Open the browser demo](https://abdullahshamadeh.github.io/SMAC2026/) · No sign-in required
+
+<p>
+  <img src="../docs/media/family-compass-planning.png" width="245" alt="Confirmed sample dinner plan and reminder">
+  <img src="../docs/media/family-compass-sharing.png" width="245" alt="Sample Compass answer with source and freshness">
+</p>
+
 ## A quick walkthrough
 
 1. Open **Chat** and turn the sample Friday dinner message into a plan.

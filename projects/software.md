@@ -12,7 +12,7 @@ Contributed to the Next.js frontend of a team-built editor, including sign-in, e
 
 An AI-assisted Flutter prototype for consent-based family coordination. The demo uses simulated scenarios for plans, polls, reminders and explicit sharing. The second prototype has a web build, nine documented widget tests and checks for Arabic right-to-left layouts. It is not a live location or messaging service.
 
-[Public repository](https://github.com/AbdullahSHamadeh/SMAC2026) · [Prototype release work](https://github.com/AbdullahSHamadeh/SMAC2026/pull/1)
+[Walkthrough](family-compass.md) · [Public repository](https://github.com/AbdullahSHamadeh/SMAC2026) · [Prototype release work](https://github.com/AbdullahSHamadeh/SMAC2026/pull/1)
 
 ## Student Co-op Discovery Platform
 

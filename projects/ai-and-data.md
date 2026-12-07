@@ -20,6 +20,8 @@
 
 **What I worked through:** Listings, daily availability snapshots and reservations; the difference between reservation creation time and the stay date when defining the target. A late booking is not a positive inside the window, and a truncated window is not proof of a negative.
 
+[Read the synthetic time-window case study and run the small example](rental-pricing-case-study.md).
+
 ## EventFlow: Temporal Event Prediction
 
 **Setting:** Deep learning team coursework, 2026.

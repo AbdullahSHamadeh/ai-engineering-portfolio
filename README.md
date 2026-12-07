@@ -6,14 +6,18 @@ Abu Dhabi, UAE · [LinkedIn](https://ae.linkedin.com/in/abdullah-hamadeh-4b2b3b3
 
 I’m interested in how data is turned into reliable predictions and useful software. This portfolio separates what I worked on from outcomes achieved by a team.
 
+## Featured project
+
+**Family Compass** is a consent-based family planning prototype built with Flutter. [Start with the walkthrough](projects/family-compass.md), then explore the [released source](https://github.com/AbdullahSHamadeh/SMAC2026). The example scenarios are simulated.
+
 ## Start here
 
 | Project | What to look for |
 | --- | --- |
 | [CreditSense](projects/ai-and-data.md#creditsense-loan-risk-assessment) | **3rd of 29 on the final Kaggle leaderboard** with The Lions |
-| [Rental Pricing Assistant](projects/ai-and-data.md#short-term-rental-pricing-assistant) | Individual study of seven-day booking probability and price recommendations |
+| [Rental Pricing Assistant](projects/rental-pricing-case-study.md) | Individual study of seven-day booking probability and price recommendations |
 | [Collaborative Document Editor](projects/software.md#real-time-collaborative-document-editor) | Frontend workflow and testing contributions in a team-built editor |
-| [Family Compass](projects/software.md#family-compass) | Flutter prototypes for consent-based family coordination |
+| [Family Compass](projects/family-compass.md) | Flutter prototypes for consent-based family coordination |
 | [EDA Smart Classroom](projects/research-and-leadership.md#eda-smart-classroom) | Team leadership, demo, institutional pricing and market analysis |
 | [AI and External Auditing](projects/research-and-leadership.md#ai-and-the-future-of-external-auditing) | A literature-based comparison of AI assistance and agentic workflows |
 

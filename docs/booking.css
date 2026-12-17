@@ -51,3 +51,13 @@ select {
   .calendar { gap: .15rem; }
   .after { font-size: .75rem; align-self: end; }
 }
+@media (max-width: 19rem) {
+  .case { --gutter: .75rem; }
+  .experiment { padding: .75rem; }
+  .choices { grid-template-columns: minmax(0, 1fr); }
+  select { min-width: 0; font-size: .875rem; }
+  .calendar {
+    grid-template-columns: repeat(7, minmax(0, 1fr)) 2.25rem;
+    gap: .08rem; font-size: .875rem;
+  }
+}

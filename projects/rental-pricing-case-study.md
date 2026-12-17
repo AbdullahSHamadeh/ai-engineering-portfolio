@@ -35,4 +35,10 @@ python3 projects/synthetic/seven_day_label.py
 python3 -m unittest discover -s projects/synthetic -p 'test_*.py'
 ```
 
-The script prints positive, negative and unknown. It illustrates the target definition without using rental data, trained weights or a live pricing service.
+The script prints positive, negative and unknown. It uses no private rental records or trained model weights.
+
+To check all twelve combinations in the [interactive example](../docs/booking.js), run the [browser logic tests](../tests/booking.test.mjs) with Node.js (tested on v25.8.2).
+
+```sh
+node --test tests/booking.test.mjs
+```

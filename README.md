@@ -8,6 +8,7 @@ I study AI engineering at MBZUAI in Abu Dhabi. These notes describe the question
 
 | Try it | What you can change | How it works |
 | --- | --- | --- |
+| [EDA Smart Classroom](https://abdullahshamadeh.github.io/eda.html) | Explore a simulated lesson minute by minute. Try a question privately and see what a teacher might ask next. | [My role, the startup pitch and student privacy](projects/research-and-leadership.md#eda-smart-classroom) |
 | [Family Compass](https://abdullahshamadeh.github.io/SMAC2026/) | Start a dinner poll or switch between a shared update and a private one. | [Flutter walkthrough](projects/family-compass.md) |
 | [Seven-day booking forecast](https://abdullahshamadeh.github.io/ai-engineering-portfolio/booking.html) | Change a booking date and see when incomplete records leave the training label unknown. | [Python and tests](projects/rental-pricing-case-study.md) |
 | [EventFlow](https://abdullahshamadeh.github.io/eventflow.html) | Rearrange machine events without changing how often each one appears. | [Evaluation method](projects/ai-and-data.md#eventflow-temporal-event-prediction) |
@@ -21,7 +22,6 @@ I study AI engineering at MBZUAI in Abu Dhabi. These notes describe the question
 | [CreditSense](projects/ai-and-data.md#creditsense-loan-risk-assessment) | I presented the features and model choices for our credit risk challenge. My team, The Lions, placed **3rd of 29** on the final in-class Kaggle leaderboard. |
 | [Internship discovery platform](projects/software.md#student-co-op-discovery-platform) | As product manager, I coordinated three sprints, designed the student interface and integrated job feeds. |
 | [Collaborative document editor](projects/software.md#real-time-collaborative-document-editor) | I worked on sign-in and document loading and built a review panel for AI suggestions. |
-| [EDA Smart Classroom](projects/research-and-leadership.md#eda-smart-classroom) | I led the team, presented our simulated classroom dashboard and worked on pricing for schools in the Gulf. |
 
 ## Research and training
 

@@ -22,7 +22,17 @@ I examined how immediate feedback and difficulty affect focus. In the poster, I 
 
 **Team lead and presenter · Entrepreneurship coursework · September and October 2025**
 
-I coordinated the team and presented a teacher dashboard using a simulated 45-minute lesson. It showed when engagement changed and suggested classroom activities a teacher could try. I also proposed pricing for schools, estimated the potential market in the UAE and wider Gulf, and compared competing tools.
+[Try the simulated lesson](https://abdullahshamadeh.github.io/eda.html) · [See the class totals and practice questions](https://github.com/AbdullahSHamadeh/abdullahshamadeh.github.io/blob/main/docs/lesson.mjs)
+
+Someone can miss one step in a lecture and spend the rest of the hour trying to catch up. Our idea for EDA (Engagement & Diagnostic Assistant) was to give teachers feedback during a lesson and let students revisit a difficult topic privately through the school’s learning platform.
+
+I led the team and presented our prototype. I also helped estimate the market in the UAE and wider Gulf, compare alternatives and propose subscription pricing for schools.
+
+**The pitch and the prototype.** We proposed using AI to analyze classroom video and audio for changes in participation. The Python and Streamlit demo ran on a simulated 45-minute class. It used rules to suggest activities such as a two-question quiz or a discussion in pairs. It didn’t process recordings or validate whether a student understood the lesson.
+
+**What I’d change.** The simulation marked five out of ten students as on task at minute 18. That tells us nothing about which students understood derivatives. I’d give students a private way to request a recap, show teachers only grouped requests and keep individual attention scores out of grading. I’d check whether the recap helped by asking a follow-up question.
+
+The web version uses 45 class totals from the simulation. It includes new practice questions with local feedback. It doesn’t use the camera or microphone, or send answers to a server.
 
 ## Professional development
 

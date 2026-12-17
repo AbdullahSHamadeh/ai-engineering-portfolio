@@ -11,6 +11,8 @@ I study AI engineering at MBZUAI in Abu Dhabi. These notes describe the question
 | [Family Compass](https://abdullahshamadeh.github.io/SMAC2026/) | Start a dinner poll or switch between a shared update and a private one. | [Flutter walkthrough](projects/family-compass.md) |
 | [Seven-day booking forecast](https://abdullahshamadeh.github.io/ai-engineering-portfolio/booking.html) | Change a booking date and see when incomplete records leave the training label unknown. | [Python and tests](projects/rental-pricing-case-study.md) |
 | [EventFlow](https://abdullahshamadeh.github.io/eventflow.html) | Rearrange machine events without changing how often each one appears. | [Evaluation method](projects/ai-and-data.md#eventflow-temporal-event-prediction) |
+| [Receipt Reader](https://abdullahshamadeh.github.io/#receipts) | See why an unreadable total and a zero amount need different outputs. | [Python CLI and tests](https://github.com/AbdullahSHamadeh/A1220-lab1-AbdullahHamadeh) |
+| [Abu Dhabi from orbit](https://abdullahshamadeh.github.io/sky.html) | Slide between projected satellite observations and the illustration on my homepage. | [C++ renderer](https://github.com/AbdullahSHamadeh/abdullahshamadeh.github.io/tree/main/art) |
 
 ## Team projects
 

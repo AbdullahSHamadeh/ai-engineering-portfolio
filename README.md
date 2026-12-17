@@ -1,34 +1,32 @@
-# Abdullah Hamadeh | AI Engineering Portfolio
+# Abdullah Hamadeh
 
-B.Sc. Artificial Intelligence, Engineering Track · MBZUAI · Expected 2029
+I study artificial intelligence on the engineering track at [Mohamed bin Zayed University of Artificial Intelligence](https://mbzuai.ac.ae/) in Abu Dhabi. I expect to graduate in 2029.
 
-Abu Dhabi, UAE · [LinkedIn](https://ae.linkedin.com/in/abdullah-hamadeh-4b2b3b37a)
+[Portfolio website](https://abdullahshamadeh.github.io/ai-engineering-portfolio/) · [LinkedIn](https://www.linkedin.com/in/abdullah-hamadeh-4b2b3b37a/) · [First in the UAE, Advanced Track (private schools)](https://www.albayan.ae/news/uae/education/144412)
 
-I’m interested in how data is turned into reliable predictions and useful software. This portfolio separates what I worked on from outcomes achieved by a team.
+## Two projects you can try
 
-## Featured project
+**[Seven-day booking forecast](https://abdullahshamadeh.github.io/ai-engineering-portfolio/booking.html)**
 
-**Family Compass** is a consent-based family planning prototype built with Flutter. [Try the browser demo](https://abdullahshamadeh.github.io/SMAC2026/) · [Read the walkthrough and see both screenshots](projects/family-compass.md) · [Released source](https://github.com/AbdullahSHamadeh/SMAC2026). The example scenarios are simulated.
+Change two dates to see why a booking on day eight and a reservation history that ends too early need different labels. [Python example and tests](projects/rental-pricing-case-study.md)
 
-[Open the portfolio website](https://abdullahshamadeh.github.io/ai-engineering-portfolio/) for a quick overview.
+**[Family Compass](https://abdullahshamadeh.github.io/SMAC2026/)**
 
-## Start here
+I built two Flutter prototypes for planning family gatherings. Try turning a chat about Friday dinner into a poll, then check what each family member chose to share. The demo uses fictional people and runs without a sign-in. [Walkthrough and screenshots](projects/family-compass.md)
 
-| Project | What to look for |
+## Selected work
+
+| Project | My part and the team result |
 | --- | --- |
-| [CreditSense](projects/ai-and-data.md#creditsense-loan-risk-assessment) | **3rd of 29 on the final Kaggle leaderboard** with The Lions |
-| [Rental Pricing Assistant](projects/rental-pricing-case-study.md) | Individual study of seven-day booking probability and price recommendations |
-| [Collaborative Document Editor](projects/software.md#real-time-collaborative-document-editor) | Frontend workflow and testing contributions in a team-built editor |
-| [Family Compass](projects/family-compass.md) | Flutter prototypes for consent-based family coordination |
-| [EDA Smart Classroom](projects/research-and-leadership.md#eda-smart-classroom) | Team leadership, demo, institutional pricing and market analysis |
-| [AI and External Auditing](projects/research-and-leadership.md#ai-and-the-future-of-external-auditing) | A literature-based comparison of AI assistance and agentic workflows |
+| [CreditSense](projects/ai-and-data.md#creditsense-loan-risk-assessment) | I presented our approach to credit risk and interest rates. The Lions finished **3rd of 29 teams** on the final in-class Kaggle leaderboard. |
+| [EventFlow](projects/ai-and-data.md#eventflow-temporal-event-prediction) | I set up the repository and presented how we checked the order and diversity of simulated machine events. |
+| [Internship Discovery Platform](projects/software.md#student-co-op-discovery-platform) | As product manager, I organized our backlog and contributed the student interface, job feeds and interview workflow. |
+| [Collaborative Document Editor](projects/software.md#real-time-collaborative-document-editor) | I worked on sign-in, document loading, the AI review panel and component tests in Next.js. |
+| [EDA Smart Classroom](projects/research-and-leadership.md#eda-smart-classroom) | I led the team and presented a dashboard for a simulated lesson, together with a pricing and market analysis. |
 
-## Browse by area
+## Research and other work
 
-- [AI, data engineering and competitions](projects/ai-and-data.md) · CreditSense, the rental project, EventFlow and Koshary
-- [Software and product prototypes](projects/software.md) · Collaborative Editor, Family Compass, Co-op Discovery, Mac Agent and MotorLink
-- [Research, leadership and training](projects/research-and-leadership.md) · EDA, external auditing, gamification and Khalifa University training
+- [AI and external auditing](projects/research-and-leadership.md#ai-and-the-future-of-external-auditing) · [Game mechanics and focus](projects/research-and-leadership.md#gamification) · [Khalifa University summer school](projects/research-and-leadership.md#professional-development)
+- [More machine learning projects](projects/ai-and-data.md) · [Software and product prototypes](projects/software.md)
 
-**Academic honor:** First in the UAE Advanced Track (Private Education), 2024–25; recognized by H.H. Sheikh Mohammed bin Rashid Al Maktoum.
-
-This repository contains project summaries, not redistributed assignments or datasets. Where code is linked, it points to an existing public repository. Team outcomes are identified as such; AI-assisted prototyping is not represented as unaided authorship.
+I use AI coding tools in some projects. The examples in this repository use synthetic data. Course datasets, private submissions and model weights stay out of the public portfolio.

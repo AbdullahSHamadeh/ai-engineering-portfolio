@@ -1,19 +1,31 @@
-[Back to portfolio](../README.md)
+[Portfolio](../README.md) · [Machine learning](ai-and-data.md) · [Software](software.md)
 
 # Research, leadership and training
 
-## EDA Smart Classroom
-
-I led coordination and presented a demo-stage classroom analytics concept in MBZUAI's Founders Playbook. I prepared the institutional pricing, UAE/GCC market sizing and competitor comparisons for the pitch. The project reached demo stage; this does not claim customer adoption or a deployed platform.
-
 ## AI and the Future of External Auditing
 
-An individual coursework research presentation. I synthesized academic and industry evidence on AI-assisted and agentic audit workflows and compared them through a hypothetical year-end sales-cutoff case. The analysis considered audit evidence, human accountability and how junior auditors develop judgment. I recommended human review and deliberate training opportunities. This was a literature-based project, not an empirical publication or a deployed audit tool.
+**Individual research presentation · September to November 2026**
+
+Suppose an invoice is recorded in December and the delivery record is dated January. Which year should the sale belong to?
+
+I used this hypothetical case to compare two approaches. In the first, an auditor directs each step and asks AI to compare records. In the second, an agent chooses which records to retrieve and flags possible discrepancies for review.
+
+I reviewed academic and industry research on how these workflows could affect junior auditors. I recommended that reviewers check the underlying documents and give junior staff supervised practice explaining exceptions, especially when the dates alone do not settle the question.
 
 ## Gamification
 
-An academic poster completed for a communications course. Other course deliverables included a written research outline and draft and a presentation titled *Fall Forward*.
+**Game Mechanics and Flow in Undergraduate Study · Course paper and poster · February to April 2026**
+
+I examined how immediate feedback and difficulty affect focus. In the poster, I applied those ideas to studying. For example, a practice quiz could explain a mistake right away and offer an easier question before the student tries again.
+
+## EDA Smart Classroom
+
+**Team lead and presenter · Entrepreneurship coursework · September and October 2025**
+
+I coordinated the team and presented a teacher dashboard using a simulated 45-minute lesson. It showed when engagement changed and suggested classroom activities a teacher could try. I also proposed pricing for schools, estimated the potential market in the UAE and wider Gulf, and compared competing tools.
 
 ## Professional development
 
-Khalifa University AI & Cyber Security Summer School, AI & Penetration Testing track, 2026.
+**Khalifa University · AI and Cybersecurity Summer School · May 2026**
+
+I completed the AI and Penetration Testing track. The sessions covered AI, cybersecurity, penetration testing and digital forensics. [My post about the program](https://www.linkedin.com/feed/update/urn:li:activity:7465460076703731713/)

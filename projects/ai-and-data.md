@@ -32,6 +32,8 @@ I set up the team repository and presented our sequence generation and evaluatio
 
 ### Why the order matters
 
+[Try all six event orders in the interactive example](https://abdullahshamadeh.github.io/eventflow.html)
+
 Consider two invented sequences. R means recovery and W means warning.
 
 | Sequence | Recoveries | Warnings | Consecutive pairs |

@@ -4,16 +4,31 @@ export function classify(created, through) {
   const observed = created !== null && created <= through;
   if (observed && created > 20 && created <= end) {
     const when = created === end ? "the last day of the forecast" : "inside the forecast window";
-    return ["Positive", "The booking appears on November " + created + ", " + when + ". It counts even though the guest will stay in December."];
+    return [
+      "Positive",
+      "The booking appears on November " +
+        created +
+        ", " +
+        when +
+        ". It counts even though the guest will stay in December.",
+    ];
   }
   if (through < end) {
     const remaining = end - through;
     const missing = remaining === 1 ? "one day is" : remaining + " days are";
-    return ["Unknown", "The records stop on November " + through + ". No booking is visible yet, and " + missing + " still unobserved."];
+    return [
+      "Unknown",
+      "The records stop on November " +
+        through +
+        ". No booking is visible yet, and " +
+        missing +
+        " still unobserved.",
+    ];
   }
-  const why = observed && created > end
-    ? "The guest booked on November " + created + ", after the November 27 cutoff."
-    : "There is no booking in the seven days after November 20.";
+  const why =
+    observed && created > end
+      ? "The guest booked on November " + created + ", after the November 27 cutoff."
+      : "There is no booking in the seven days after November 20.";
   return ["Negative", why + " We have records for the entire forecast window."];
 }
 
@@ -30,6 +45,7 @@ function setup() {
       cell.classList.toggle("booked", day === booking && day <= lastSeen);
       cell.classList.toggle("unseen", day > lastSeen);
     }
+    document.querySelector(".result").dataset.state = label;
     document.getElementById("label").textContent = label;
     document.getElementById("reason").textContent = explanation;
   }

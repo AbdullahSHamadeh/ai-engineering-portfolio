@@ -1,91 +1,25 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Abdullah Hamadeh | AI Engineering Portfolio</title>
-  <meta name="description" content="AI engineering projects by Abdullah Hamadeh at MBZUAI. Try a Flutter prototype, change a forecast window or inspect a frontend contribution.">
-  <link rel="stylesheet" href="./portfolio.css">
-</head>
-<body>
-  <a class="skip" href="#main">Skip to work</a>
-  <header class="wrap masthead">
-    <div>
-      <h1 class="name">Abdullah Hamadeh</h1>
-      <p>AI engineering undergraduate at MBZUAI · Abu Dhabi, UAE</p>
-    </div>
-    <nav aria-label="Profiles">
-      <a href="https://github.com/AbdullahSHamadeh/ai-engineering-portfolio">GitHub</a>
-      <a href="https://www.linkedin.com/in/abdullah-hamadeh-4b2b3b37a/">LinkedIn</a>
-    </nav>
-  </header>
-  <main id="main" class="wrap">
-    <section class="feature" aria-labelledby="compass">
-      <div class="feature-copy">
-        <p class="kicker">Personal project · Flutter</p>
-        <h2 id="compass">Family Compass</h2>
-        <p>A family can agree on a dinner time without sharing anyone’s location.</p>
-        <p>I built two Flutter prototypes for planning family gatherings. Try turning the Friday dinner chat into a poll, then check who shared the latest update.</p>
-        <div class="links">
-          <a class="primary" href="https://abdullahshamadeh.github.io/SMAC2026/">Try the demo</a>
-          <a href="https://github.com/AbdullahSHamadeh/ai-engineering-portfolio/blob/main/projects/family-compass.md">Walkthrough</a>
-          <a href="https://github.com/AbdullahSHamadeh/SMAC2026">Source code</a>
-        </div>
-        <p class="caption">Simulated people and plans. No sign-in required.</p>
-      </div>
-      <figure class="screens">
-        <img src="./media/family-compass-planning.png" width="860" height="1864" alt="Friday family dinner confirmed for 7:30 PM, with a reminder.">
-        <img src="./media/family-compass-sharing.png" width="860" height="1864" alt="A sample family update showing who shared it and when.">
-      </figure>
-    </section>
-    <section class="index" id="projects" aria-labelledby="project-title">
-      <h2 id="project-title">Selected projects</h2>
-      <article>
-        <div><h3>Rental Pricing Assistant</h3><p class="kind">Data engineering</p></div>
-        <p>I built an API to estimate seven-day booking probabilities and suggest nightly rates. Try changing the booking date to see what counts in the forecast.</p>
-        <a href="./booking.html">Try the case study</a>
-      </article>
-      <article>
-        <div><h3>CreditSense</h3><p class="kind">Machine learning</p></div>
-        <p>Our team placed <strong>3rd of 29</strong> in an in-class Kaggle competition. I presented how we used loan applications to predict risk tiers and interest rates.</p>
-        <a href="https://github.com/AbdullahSHamadeh/ai-engineering-portfolio/blob/main/projects/ai-and-data.md#creditsense-loan-risk-assessment">Team result</a>
-      </article>
-      <article>
-        <div><h3>EventFlow</h3><p class="kind">Deep learning</p></div>
-        <p>I presented how our team compared simulated and recorded machine events. Counting events alone can miss changes in their order.</p>
-        <a href="https://github.com/AbdullahSHamadeh/ai-engineering-portfolio/blob/main/projects/ai-and-data.md#eventflow-temporal-event-prediction">See an example</a>
-      </article>
-      <article>
-        <div><h3>Internship Discovery</h3><p class="kind">Product management</p></div>
-        <p>As product manager, I prioritized our backlog and designed the application workflow. I also added job feeds, interview tracking and profile editing.</p>
-        <a href="https://github.com/AbdullahSHamadeh/ai-engineering-portfolio/blob/main/projects/software.md#student-co-op-discovery-platform">My contributions</a>
-      </article>
-      <article>
-        <div><h3>Collaborative Editor</h3><p class="kind">Software engineering</p></div>
-        <p>I worked on sign-in and document loading in Next.js. I also added a panel and a component test for reviewing AI suggestions.</p>
-        <a href="https://github.com/Yelar/AI1220B-task-1/commit/b5be96fd5c8d3f61d2c8c26dc507ed1209dc4bb6">View code changes</a>
-      </article>
-      <article>
-        <div><h3>EDA Smart Classroom</h3><p class="kind">Entrepreneurship</p></div>
-        <p>I led a demo of a classroom dashboard for a simulated lesson and developed a pricing proposal for schools.</p>
-        <a href="https://github.com/AbdullahSHamadeh/ai-engineering-portfolio/blob/main/projects/research-and-leadership.md#eda-smart-classroom">Project overview</a>
-      </article>
-    </section>
-    <section class="research" aria-labelledby="research-title">
-      <h2 id="research-title">Course research</h2>
-      <div>
-        <a href="https://github.com/AbdullahSHamadeh/ai-engineering-portfolio/blob/main/projects/research-and-leadership.md#ai-and-the-future-of-external-auditing">AI and the future of external auditing</a>
-        <p>How should a junior auditor check a finding when invoice and delivery dates disagree?</p>
-      </div>
-      <div>
-        <a href="https://github.com/AbdullahSHamadeh/ai-engineering-portfolio/blob/main/projects/research-and-leadership.md#gamification">Game mechanics and student focus</a>
-        <p>How can practice questions use feedback and difficulty to keep students engaged?</p>
-      </div>
-    </section>
-  </main>
-  <footer class="wrap">
-    <a href="https://github.com/AbdullahSHamadeh/ai-engineering-portfolio">All projects on GitHub</a>
-    <a href="https://www.albayan.ae/news/uae/education/144412" hreflang="ar">UAE academic distinction (Arabic)</a>
-  </footer>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Abdullah Hamadeh | Personal website</title>
+    <link rel="canonical" href="https://abdullahshamadeh.github.io/" />
+    <link rel="stylesheet" href="./portfolio.css" />
+    <script>
+      const anchors = { compass: "family", "project-title": "projects", "research-title": "research" };
+      const hash = location.hash.slice(1);
+      const mapped = Object.hasOwn(anchors, hash) ? anchors[hash] : hash;
+      location.replace("https://abdullahshamadeh.github.io/" + (mapped ? "#" + mapped : ""));
+    </script>
+    <noscript><meta http-equiv="refresh" content="0; url=https://abdullahshamadeh.github.io/" /></noscript>
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>Abdullah Hamadeh</h1>
+      <p><a href="https://abdullahshamadeh.github.io/">Visit my personal website</a></p>
+      <p><a href="https://abdullahshamadeh.github.io/#projects" id="projects">View my projects</a></p>
+      <p><a href="booking.html">Try the booking forecast</a></p>
+    </main>
+  </body>
 </html>

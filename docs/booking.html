@@ -1,78 +1,131 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Seven-day booking forecast | Abdullah Hamadeh</title>
-  <meta name="description" content="Change the booking date and the last observed date to see when an available room gets a positive, negative or unknown label. A synthetic data engineering example.">
-  <link rel="stylesheet" href="./portfolio.css">
-  <link rel="stylesheet" href="./booking.css">
-  <script type="module" src="./booking.js"></script>
-</head>
-<body>
-  <a class="skip" href="#main">Skip to the case study</a>
-  <header class="wrap masthead">
-    <a class="name" href="./">Abdullah Hamadeh</a>
-    <nav aria-label="Portfolio"><a href="./#projects">All projects</a><a href="https://github.com/AbdullahSHamadeh/ai-engineering-portfolio/blob/main/projects/rental-pricing-case-study.md">GitHub notes</a></nav>
-  </header>
-  <main class="wrap case" id="main">
-    <div class="opening">
-      <p class="kicker">Rental Pricing Assistant · Data engineering</p>
-      <h1>Does this booking count?</h1>
-      <p>On <strong>November 20</strong>, a room is available for the night of <strong>December 15</strong>. Will someone book it in the next seven days?</p>
-      <p>The forecast covers November 21 through 27. Try changing the booking date or the last date in the records. The night of the stay remains December 15.</p>
-    </div>
-    <section class="experiment" aria-labelledby="example" id="experiment" hidden>
-      <h2 id="example">Change the dates</h2>
-      <div class="choices">
-        <label>Booking created
-          <select id="created">
-            <option value="24">November 24 (day 4)</option>
-            <option value="27" selected>November 27 (day 7)</option>
-            <option value="28">November 28 (day 8)</option>
-            <option value="none">No booking</option>
-          </select>
-        </label>
-        <label>Records available through
-          <select id="through">
-            <option value="24">November 24</option>
-            <option value="27">November 27</option>
-            <option value="28" selected>November 28</option>
-          </select>
-        </label>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Seven-day booking forecast | Abdullah Hamadeh</title>
+    <meta
+      name="description"
+      content="Change the booking date and the last observed date to see when an available room gets a positive, negative or unknown label. A synthetic data engineering example."
+    />
+    <meta name="theme-color" content="#060911" />
+    <link rel="icon" type="image/svg+xml" href="./media/mark.svg" />
+    <link rel="canonical" href="https://abdullahshamadeh.github.io/ai-engineering-portfolio/booking.html" />
+    <link rel="stylesheet" href="./portfolio.css" />
+    <link rel="stylesheet" href="./booking.css" />
+    <script type="module" src="./booking.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the case study</a>
+    <header class="wrap masthead">
+      <a class="name" href="https://abdullahshamadeh.github.io/"
+        ><img src="./media/mark.svg" width="56" height="34" alt="Abdullah Hamadeh, home"
+      /></a>
+      <nav aria-label="Portfolio">
+        <a href="https://abdullahshamadeh.github.io/#projects">All projects</a
+        ><a
+          href="https://github.com/AbdullahSHamadeh/ai-engineering-portfolio/blob/main/projects/rental-pricing-case-study.md"
+          >GitHub notes ↗</a
+        >
+      </nav>
+    </header>
+    <main class="wrap case" id="main">
+      <div class="opening">
+        <p class="kicker">Rental Pricing Assistant · Data engineering</p>
+        <h1>Does this booking count?</h1>
+        <p>
+          On <strong>November 20</strong>, a room is available for the night of
+          <strong>December 15</strong>. Will someone book it in the next seven days?
+        </p>
+        <p>
+          The forecast covers November 21 through 27. Try changing the booking date or the last date in the
+          records. The night of the stay remains December 15.
+        </p>
       </div>
-      <div class="calendar" aria-hidden="true">
-        <span class="seven">7-day forecast</span><span class="after">After</span>
-        <span data-day="21">21</span><span data-day="22">22</span>
-        <span data-day="23">23</span><span data-day="24">24</span>
-        <span data-day="25">25</span><span data-day="26">26</span>
-        <span data-day="27">27</span><span data-day="28">28</span>
-      </div>
-      <div class="result" role="status" aria-atomic="true">
-        <h3 id="label"></h3>
-        <p id="reason"></p>
-      </div>
-      <div class="hint">
-        <p>Try day 8, then shorten the records to November 24.</p>
-        <button type="button" id="reset">Reset example</button>
-      </div>
-    </section>
-    <noscript>
-      <p>With complete records, a booking on November 27 is positive and a booking on November 28 is negative. If the records end November 24 with no booking yet, the outcome is unknown. Enable JavaScript to change the dates.</p>
-    </noscript>
-    <section class="explain" aria-labelledby="why">
-      <h2 id="why">Why the cutoff matters</h2>
-      <p>A reservation on day eight fills the room too late to count. Including it would teach the model to predict eventual bookings instead of bookings within a week.</p>
-      <p>If the records end on day four, an available room could still be booked in the next three days. Calling that a negative would undercount bookings. In my coursework, I excluded incomplete windows from training.</p>
-      <h2>How I used the forecast</h2>
-      <p>I built a PyTorch model to estimate booking probabilities and used FastAPI to compare nightly rates. For each candidate rate, I multiplied the rate by its predicted booking probability. The resulting score ranked the options. It could not establish how a price change would affect demand.</p>
-      <p>This example uses invented dates and shows the labeling step. The Python version also checks whether a reservation covers the requested night.</p>
-      <div class="links">
-        <a href="https://github.com/AbdullahSHamadeh/ai-engineering-portfolio/blob/main/projects/synthetic/seven_day_label.py">Read the Python example</a>
-        <a href="https://github.com/AbdullahSHamadeh/ai-engineering-portfolio/blob/main/projects/synthetic/test_seven_day_label.py">See the tests</a>
-      </div>
-    </section>
-  </main>
-  <footer class="wrap"><a href="./#projects">Back to selected projects</a><a href="https://github.com/AbdullahSHamadeh/ai-engineering-portfolio">GitHub portfolio</a></footer>
-</body>
+      <section class="experiment" aria-labelledby="example" id="experiment" hidden>
+        <h2 id="example">Change the dates</h2>
+        <div class="choices">
+          <label
+            >Booking created
+            <select id="created">
+              <option value="24">November 24 (day 4)</option>
+              <option value="27" selected>November 27 (day 7)</option>
+              <option value="28">November 28 (day 8)</option>
+              <option value="none">No booking</option>
+            </select>
+          </label>
+          <label
+            >Records available through
+            <select id="through">
+              <option value="24">November 24</option>
+              <option value="27">November 27</option>
+              <option value="28" selected>November 28</option>
+            </select>
+          </label>
+        </div>
+        <div class="calendar" aria-hidden="true">
+          <span class="seven">7-day forecast</span><span class="after">After</span>
+          <span data-day="21">21</span><span data-day="22">22</span> <span data-day="23">23</span
+          ><span data-day="24">24</span> <span data-day="25">25</span><span data-day="26">26</span>
+          <span data-day="27">27</span><span data-day="28">28</span>
+        </div>
+        <div class="result" role="status" aria-atomic="true">
+          <h3 id="label"></h3>
+          <p id="reason"></p>
+        </div>
+        <div class="hint">
+          <p>Try day eight, then shorten the records to November 24.</p>
+          <button type="button" id="reset">Reset example</button>
+        </div>
+      </section>
+      <noscript>
+        <p>
+          With complete records, a booking on November 27 is positive and a booking on November 28 is
+          negative. If the records end November 24 with no booking yet, the outcome is unknown. Enable
+          JavaScript to change the dates.
+        </p>
+      </noscript>
+      <section class="explain" aria-labelledby="why">
+        <div>
+          <h2 id="why">Why the cutoff matters</h2>
+          <p>
+            A reservation on day eight fills the room too late to count. Including it would teach the model
+            to predict eventual bookings instead of bookings within a week.
+          </p>
+          <p>
+            If the records end on day four, an available room could still be booked in the next three days.
+            Calling that a negative would undercount bookings. In my coursework, I excluded incomplete
+            windows from training.
+          </p>
+        </div>
+        <div>
+          <h2>How I used the forecast</h2>
+          <p>
+            I built a PyTorch model to estimate booking probabilities and used FastAPI to compare nightly
+            rates. For each candidate rate, I multiplied the rate by its predicted booking probability. The
+            resulting score ranked the options. It could not establish how a price change would affect
+            demand.
+          </p>
+          <p>
+            This example uses invented dates and shows the labeling step. The Python version also checks
+            whether a reservation covers the requested night.
+          </p>
+          <div class="links">
+            <a
+              href="https://github.com/AbdullahSHamadeh/ai-engineering-portfolio/blob/main/projects/synthetic/seven_day_label.py"
+              >Read the Python example</a
+            >
+            <a
+              href="https://github.com/AbdullahSHamadeh/ai-engineering-portfolio/blob/main/projects/synthetic/test_seven_day_label.py"
+              >See the tests</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a href="https://abdullahshamadeh.github.io/#projects">← Back to projects</a
+      ><a href="https://github.com/AbdullahSHamadeh/ai-engineering-portfolio">GitHub portfolio</a>
+    </footer>
+  </body>
 </html>

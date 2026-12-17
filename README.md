@@ -1,32 +1,40 @@
-# Abdullah Hamadeh
+# Engineering projects
 
-I study artificial intelligence on the engineering track at [Mohamed bin Zayed University of Artificial Intelligence](https://mbzuai.ac.ae/) in Abu Dhabi. I expect to graduate in 2029.
+[Abdullah Hamadeh](https://abdullahshamadeh.github.io/) · [GitHub profile](https://github.com/AbdullahSHamadeh) · [LinkedIn](https://www.linkedin.com/in/abdullah-hamadeh-4b2b3b37a/)
 
-[Portfolio website](https://abdullahshamadeh.github.io/ai-engineering-portfolio/) · [LinkedIn](https://www.linkedin.com/in/abdullah-hamadeh-4b2b3b37a/) · [First in the UAE, Advanced Track (private schools)](https://www.albayan.ae/news/uae/education/144412)
+I study AI engineering at MBZUAI in Abu Dhabi. These notes describe the questions I worked on, the code you can run, and my contributions to team projects.
 
-## Two projects you can try
+## Interactive examples
 
-**[Seven-day booking forecast](https://abdullahshamadeh.github.io/ai-engineering-portfolio/booking.html)**
+| Try it | What you can change | How it works |
+| --- | --- | --- |
+| [Family Compass](https://abdullahshamadeh.github.io/SMAC2026/) | Start a dinner poll or switch between a shared update and a private one. | [Flutter walkthrough](projects/family-compass.md) |
+| [Seven-day booking forecast](https://abdullahshamadeh.github.io/ai-engineering-portfolio/booking.html) | Change a booking date and see when incomplete records leave the training label unknown. | [Python and tests](projects/rental-pricing-case-study.md) |
+| [EventFlow](https://abdullahshamadeh.github.io/eventflow.html) | Rearrange machine events without changing how often each one appears. | [Evaluation method](projects/ai-and-data.md#eventflow-temporal-event-prediction) |
 
-Change two dates to see why a booking on day eight and a reservation history that ends too early need different labels. [Python example and tests](projects/rental-pricing-case-study.md)
+## Team projects
 
-**[Family Compass](https://abdullahshamadeh.github.io/SMAC2026/)**
-
-I built two Flutter prototypes for planning family gatherings. Try turning a chat about Friday dinner into a poll, then check what each family member chose to share. The demo uses fictional people and runs without a sign-in. [Walkthrough and screenshots](projects/family-compass.md)
-
-## Selected work
-
-| Project | My part and the team result |
+| Project | My role |
 | --- | --- |
-| [CreditSense](projects/ai-and-data.md#creditsense-loan-risk-assessment) | I presented our approach to credit risk and interest rates. The Lions finished **3rd of 29 teams** on the final in-class Kaggle leaderboard. |
-| [EventFlow](projects/ai-and-data.md#eventflow-temporal-event-prediction) | I set up the repository and presented how we checked the order and diversity of simulated machine events. |
-| [Internship Discovery Platform](projects/software.md#student-co-op-discovery-platform) | As product manager, I organized our backlog and contributed the student interface, job feeds and interview workflow. |
-| [Collaborative Document Editor](projects/software.md#real-time-collaborative-document-editor) | I worked on sign-in, document loading, the AI review panel and component tests in Next.js. |
-| [EDA Smart Classroom](projects/research-and-leadership.md#eda-smart-classroom) | I led the team and presented a dashboard for a simulated lesson, together with a pricing and market analysis. |
+| [CreditSense](projects/ai-and-data.md#creditsense-loan-risk-assessment) | I presented the features and model choices for our credit risk challenge. My team, The Lions, placed **3rd of 29** on the final in-class Kaggle leaderboard. |
+| [Internship discovery platform](projects/software.md#student-co-op-discovery-platform) | As product manager, I coordinated three sprints, designed the student interface and integrated job feeds. |
+| [Collaborative document editor](projects/software.md#real-time-collaborative-document-editor) | I worked on sign-in and document loading and built a review panel for AI suggestions. |
+| [EDA Smart Classroom](projects/research-and-leadership.md#eda-smart-classroom) | I led the team, presented our simulated classroom dashboard and worked on pricing for schools in the Gulf. |
 
-## Research and other work
+## Research and training
 
-- [AI and external auditing](projects/research-and-leadership.md#ai-and-the-future-of-external-auditing) · [Game mechanics and focus](projects/research-and-leadership.md#gamification) · [Khalifa University summer school](projects/research-and-leadership.md#professional-development)
-- [More machine learning projects](projects/ai-and-data.md) · [Software and product prototypes](projects/software.md)
+- [AI and external auditing](projects/research-and-leadership.md#ai-and-the-future-of-external-auditing) examines an invoice recorded in December for goods delivered in January.
+- [Game mechanics and student focus](projects/research-and-leadership.md#gamification) looks at feedback and difficulty in practice quizzes.
+- [Khalifa University summer school](projects/research-and-leadership.md#professional-development) covered AI and cybersecurity.
 
-I use AI coding tools in some projects. The examples in this repository use synthetic data. Course datasets, private submissions and model weights stay out of the public portfolio.
+## Run the booking example
+
+Use Python 3.10 or later for the labeling example and Node 22.7 or later for the browser logic tests.
+
+```sh
+python3 projects/synthetic/seven_day_label.py
+python3 -m unittest discover -s projects/synthetic -p 'test_*.py'
+node --test tests/*.mjs
+```
+
+I used AI coding tools in some projects. The public examples use synthetic data. I keep course datasets, model weights and private submissions out of this repository.

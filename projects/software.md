@@ -14,9 +14,9 @@ One challenge was combining vacancies from multiple sources. I added feeds from 
 
 ## Family Compass
 
-**Personal project · Flutter and Dart · July and August 2026**
+**Personal project · Flutter and Dart · July and August 2026, updated December 2026**
 
-I used AI coding tools to build two prototypes. The first explored five tabs. In the second, a family can agree on a dinner time without sharing anyone’s location. I checked the layout in Arabic and English and used nine widget tests for the second prototype.
+I used AI coding tools to build two prototypes. The first explored five tabs. In the second, a family can agree on a dinner time without sharing anyone’s location. The latest demo lets visitors compare what happens when someone shares an update and when they keep it private. I checked Arabic and English layouts and ran 15 widget tests.
 
 [Browser demo](https://abdullahshamadeh.github.io/SMAC2026/) · [Walkthrough](family-compass.md) · [Repository](https://github.com/AbdullahSHamadeh/SMAC2026)
 

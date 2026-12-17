@@ -1,38 +1,13 @@
-# Portfolio design
+# Project notes and booking example
 
-This is a technical portfolio for internship reviewers. A visitor should be able to try a project, understand my role and inspect the relevant work without opening a university account.
+The [personal homepage](https://abdullahshamadeh.github.io/) introduces the work. This repository keeps the technical explanations and the runnable synthetic booking example. The old landing page forwards previous links, including the project and research anchors.
 
-The design is plain, personal and precise. Its starting points are the serif headings and fine rules of my CV, and the soft green of the Family Compass interface. The main visual is a pair of real app screens showing two different decisions. The project index uses an aligned column for the evidence behind each claim.
+## Interface
 
-## Type and spacing
+The booking example shares the homepage’s midnight background, pale headings and warm links. Its eight calendar cells make the boundary between day seven and day eight visible. The label and explanation convey the outcome even without color. The current reservation disappears when it falls beyond the observation date.
 
-The site uses Georgia for names and titles, with Avenir Next and Segoe UI for the body. Native fallbacks keep the site independent of web fonts. The 16 px base and roughly 1.20 scale give 14, 16, 19, 23, 28 and 33 px roles. Larger titles use responsive sizes. Body copy uses a 1.55 line height and a reading width under 70 characters.
+The two selectors and reset button work by keyboard. A live region announces label changes. Narrow screens stack the inputs and preserve the full timeline. Locally served DM Sans, Manrope and IBM Plex Mono include their licenses in [docs/fonts](docs/fonts/).
 
-A four-pixel unit guides spacing. Leave more space between projects than between a title and its description. Use thin rules and square edges on the index, a small radius on controls and a larger one on the screenshots. No shadows or decorative animation.
+## Checks
 
-## Color
-
-| Use | OKLCH |
-| --- | --- |
-| Page | 99% 0.004 145 |
-| Ink | 25% 0.033 175 |
-| Secondary text | 42% 0.024 175 |
-| Rule | 83% 0.022 160 |
-| Primary link | 37% 0.068 174 |
-| Selected control | 32% 0.057 174 |
-| Sample background | 94% 0.022 162 |
-| Keyboard focus | 48% 0.15 45 |
-
-## Interaction and checks
-
-Use native controls, underlined text links and visible keyboard focus. The booking example has a text result for every state, and anyone without JavaScript can still read the cases and inspect the Python source. Colors never carry a result on their own. Keep the site static, with no tracking or form submissions. Check the layout in a narrow phone viewport and a desktop browser before publishing.
-
-## Revision history
-
-- December 2026. Added the project index, a worked example and direct evidence links. Kept both original screenshots, a light theme and the single-column layout on phones.
-
-## Review checklist
-
-- Both screens use the original prototype images and descriptive alternative text. The index puts links beside each project on desktop and below it on mobile.
-- The booking example has twelve input combinations. Test all of them, including the reset button, when editing the dates.
-- Confirm the project links remain keyboard accessible and the status text explains each outcome without depending on color.
+Run the tests listed in the README. The JavaScript suite covers all twelve selector combinations and checks that an unseen reservation cannot affect the label.
